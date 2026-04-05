@@ -57,5 +57,7 @@
 환각은 gemini랑 gpt에 발생하지만 gemini가 더 자세하게 거짓말을 함 이미 알려진 정보는 두 AI전부 정확하게 말함
 
 환각: gemini - up
+
 상세함: gemini - up
+
 정확함: 동일
