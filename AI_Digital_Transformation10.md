@@ -91,7 +91,7 @@ https://suno.com/s/v404RNqGLpL94pea
 어느정도 개선은 되었지만 아직까진 원하는 느낌을 살리려면 프롬포트 연습이 더 필요할 것 같다
 </details>
 
-# 종합 프로젝트 음악 계획
+# 종합 프로젝트 계획(확정 x)
 
 <details>
 <summary>계획</summary>
