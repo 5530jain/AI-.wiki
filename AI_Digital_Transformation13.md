@@ -1,3 +1,11 @@
+# 프로젝트
+
+
+[lz94jerog1gig59.pdf](https://github.com/user-attachments/files/28683176/lz94jerog1gig59.pdf)
+
+
+
+
 # AI윤리 문제 기사
 
 https://www.dongascience.com/ko/news/71047
