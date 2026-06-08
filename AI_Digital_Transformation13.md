@@ -1,14 +1,16 @@
 # 프로젝트
 
+발표용
+
 [lz94jerog1gig59 (2).pdf](https://github.com/user-attachments/files/28689815/lz94jerog1gig59.2.pdf)
 
-컨셉 홍보 ppt?
+컨셉 홍보 ppt(?)
 
 [Nexara_Infinite_Gaming (2).pdf](https://github.com/user-attachments/files/28690253/Nexara_Infinite_Gaming.2.pdf)
 
 <details>
 
-<summary> 결과물? </summary>
+<summary> 결과물 </summary>
 
 https://github.com/user-attachments/assets/68057a3c-1d5d-454d-9e73-5d91efd62357
 
