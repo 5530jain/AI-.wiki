@@ -1,8 +1,7 @@
 # 프로젝트
 
+[lz94jerog1gig59 (2).pdf](https://github.com/user-attachments/files/28689815/lz94jerog1gig59.2.pdf)
 
-
-[lz94jerog1gig59 (1).pdf](https://github.com/user-attachments/files/28683232/lz94jerog1gig59.1.pdf)
 
 <details>
 
