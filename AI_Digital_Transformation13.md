@@ -4,9 +4,13 @@
 
 [lz94jerog1gig59 (1).pdf](https://github.com/user-attachments/files/28683232/lz94jerog1gig59.1.pdf)
 
+<details>
+
+<summary> 결과물? </summary>
 
 https://github.com/user-attachments/assets/68057a3c-1d5d-454d-9e73-5d91efd62357
 
+</details>
 
 
 
